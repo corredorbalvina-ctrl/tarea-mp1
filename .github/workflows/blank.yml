@@ -1,0 +1,15 @@
+# Inicializar repositorio local
+git init
+
+# Conectar con el remoto (usa el enlace HTTPS o SSH que te da GitHub)
+https://github.com/corredorbalvina-ctrl/tarea-mp1/new/main?filename=.github%2Fworkflows%2Fblank.yml&workflow_template=ci%2Fblank
+
+# Agregar archivos
+git add .
+
+# Primer commit
+git commit -m "tarea1-mp1"
+
+# Subir al repositorio remoto
+git push -u origin master
+
